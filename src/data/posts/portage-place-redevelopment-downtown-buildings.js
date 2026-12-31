@@ -204,7 +204,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank)"
+      "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill](/blog/brick-repointing-cost-winnipeg-walk-ups)"
     }
   ],
   "faqsTitle": "Portage Place redevelopment questions",
@@ -271,6 +271,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "brick-repointing-cost-winnipeg-walk-ups",
+      "title": "Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill",
+      "excerpt": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-31",
+      "readMinutes": 7,
+      "image": {
+        "base": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "888b9f42",
+          "6aad9ce7",
+          "e253799a"
+        ],
+        "avif": [
+          "17f74be5",
+          "7071da39",
+          "925d28bc"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "winnipeg-retail-market-2026",
       "title": "Winnipeg Retail Market 2026: Where It Is Growing",
       "excerpt": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
@@ -321,34 +349,6 @@ export default {
           "d1a36912",
           "e719db6e",
           "4992aad7"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
-    },
-    {
-      "slug": "winnipeg-housing-starts-older-rental-buildings",
-      "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
-      "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
-      "category": "Winnipeg Market News",
-      "date": "2026-12-10",
-      "readMinutes": 7,
-      "image": {
-        "base": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "edb24da5",
-          "1f4b7f9f",
-          "66c77117"
-        ],
-        "avif": [
-          "550482cd",
-          "1953a300",
-          "c14dd1f3"
         ],
         "main": 1
       },

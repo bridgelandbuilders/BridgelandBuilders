@@ -23,6 +23,1090 @@ export const BLOG_CATEGORIES = [
 /** Published posts only (blog-raw status "published"), newest first, with bodies. */
 export const BLOG_POSTS = [
   {
+    "slug": "convert-house-to-duplex-winnipeg",
+    "title": "Convert a House to a Duplex in Winnipeg: Rules and Options",
+    "metaTitle": "Convert a House to a Duplex in Winnipeg: Rules and Options",
+    "metaDescription": "Many Winnipeg lots can now hold up to four units. Compare duplex and triplex conversions and basement suites, and the permits each one needs.",
+    "excerpt": "Many Winnipeg lots can now hold up to four units. Compare duplex and triplex conversions and basement suites, and the permits each one needs.",
+    "category": "Permits & Planning",
+    "categories": [
+      "Permits & Planning"
+    ],
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "readMinutes": 5,
+    "hero": null,
+    "heroSrc": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-880.9d20eb42.webp",
+    "heroSrcSet": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-480.0668316c.webp 480w, /images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-880.9d20eb42.webp 880w, /images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1320.829c5c18.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-480.0b3338f7.avif 480w, /images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-880.3fa983a1.avif 880w, /images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1320.84f90dc3.avif 1320w",
+    "ogImage": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1200x630.3a99df61.jpg",
+    "schemaImages": [
+      "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1200x675.b3a6e954.jpg",
+      "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1200x900.ace56625.jpg",
+      "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1200x1200.9ce71e2b.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Two-storey grey house with two matching front entrances, set up as a side-by-side duplex",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/basement-suites",
+      "/services/basement-renovations"
+    ],
+    "ctaService": "/services/basement-suites",
+    "ctaPrimary": "visit",
+    "cluster": "permits-zoning",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "As part of its Housing Accelerator Fund work, the City of Winnipeg changed its zoning by-laws on June 26, 2025 to allow two-, three- and four-unit homes as of right in many neighbourhoods. Height, setback and landscaping rules still apply. For owners looking to convert a house to a duplex in Winnipeg, that opens new ways to add rental income."
+      },
+      {
+        "t": "p",
+        "x": "Here's how the main options compare, and what to look for in a builder before you start."
+      },
+      {
+        "t": "h2",
+        "x": "Your options: duplex, triplex or suite"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Option",
+          "What it is",
+          "Typical fit"
+        ],
+        "rows": [
+          [
+            "Basement secondary suite",
+            "A self-contained suite in the basement of a house",
+            "Owner-occupied homes and rentals with good basement height"
+          ],
+          [
+            "Detached secondary suite",
+            "A garden or garage suite on the same lot",
+            "R1 or R2 lots with a single-family home"
+          ],
+          [
+            "Duplex or triplex conversion",
+            "Dividing a house into two or three units",
+            "Larger older homes in mature neighbourhoods, where zoning allows"
+          ]
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "What every option needs"
+      },
+      {
+        "t": "p",
+        "x": "**Zoning that allows it.** Rules depend on your lot's zoning and neighbourhood. Some uses may be allowed outright and others need a conditional use approval. The City's suites page allows only one attached or detached suite on a single-family property. Check the current Winnipeg Zoning By-law or ask the City before you design."
+      },
+      {
+        "t": "p",
+        "x": "**Building permits.** New suites must meet the Manitoba Building Code, including a smoke-tight barrier and fire protection between units, smoke and CO alarms, egress windows, ceiling height, sound control, and heating and ventilation. A secondary suite needs [a development permit and a building permit](/blog/secondary-suite-rules-winnipeg), plus separate electrical and plumbing permits."
+      },
+      {
+        "t": "p",
+        "x": "**A duplex or triplex is a different approval.** The City's [change-of-use building permit form](https://legacy.winnipeg.ca/ppd/Documents/permits/Change-of-Use-Single-Two-Family-Dwelling-Building-Permit-Application-Form.pdf) covers two-family homes, triplexes and fourplexes. It asks whether you need a development permit, and wants floor plans with fire and sound separation details between units. Ask the City which route fits your lot."
+      },
+      {
+        "t": "p",
+        "x": "**Utilities and services.** Plumbing, electrical capacity, water and sewer connections can drive costs, especially for detached suites."
+      },
+      {
+        "t": "p",
+        "x": "**Parking and access.** Check whether parking is required, and how tenants will get to the unit."
+      },
+      {
+        "t": "h2",
+        "x": "Basement suites: a common starting point"
+      },
+      {
+        "t": "p",
+        "x": "Many Winnipeg homes have basements that can become legal suites, though a suite has to meet more rules than an ordinary [basement development](/services/basement-renovations). Watch for:"
+      },
+      {
+        "t": "li",
+        "x": "**Ceiling height** and beams or ducts that lower it"
+      },
+      {
+        "t": "li",
+        "x": "**Egress windows** large enough for bedrooms. New openings in a foundation wall call for engineered drawings"
+      },
+      {
+        "t": "li",
+        "x": "**Moisture and foundation cracks,** common in older homes on [clay soil](/blog/clay-soil-basement-cracks-winnipeg). Active leaks or cracks go to a specialist first"
+      },
+      {
+        "t": "li",
+        "x": "**A smoke-tight barrier, fire protection** and the exits the suite needs"
+      },
+      {
+        "t": "li",
+        "x": "**Sound control** between the suite and the main floor"
+      },
+      {
+        "t": "h2",
+        "x": "Choosing a builder for a rental project in Winnipeg"
+      },
+      {
+        "t": "p",
+        "x": "Look for a builder who:"
+      },
+      {
+        "t": "oli",
+        "x": "Can give references for **permitted** suite work, which you can check in the [City's permit search](/blog/check-permit-history-winnipeg-house)."
+      },
+      {
+        "t": "oli",
+        "x": "Can walk you through zoning and permit steps before pricing."
+      },
+      {
+        "t": "oli",
+        "x": "Provides a detailed written quote with allowances clearly listed."
+      },
+      {
+        "t": "oli",
+        "x": "Can be looked up through [WCB's clearance search](/blog/how-to-check-a-contractors-wcb-clearance-manitoba) and the Companies Office."
+      },
+      {
+        "t": "oli",
+        "x": "Gives realistic timelines, including permit review time."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Adding a unit can add rental income to a property you already own and help Winnipeg's housing supply. Start with zoning, then design for code."
+      },
+      {
+        "t": "p",
+        "x": "**Thinking about a basement suite?** Bridgeland Builders develops self-contained basement suites in Winnipeg and nearby communities, with zoning and permits confirmed before the layout is set. [**Book a Free On-Site Visit**](/book-online) for a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "This is general information, not legal advice. Confirm the rules for your lot with the City."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Basement suites](/services/basement-suites) · [Secondary suite rules in Winnipeg](/blog/secondary-suite-rules-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Duplex and suite conversion questions",
+    "faqs": [
+      {
+        "q": "Can I have more than one secondary suite on a lot in Winnipeg?",
+        "a": "Not on a single-family property. The City's suites page allows only one attached or detached suite on a single-family property. Rules depend on your lot's zoning and neighbourhood, and some uses need a conditional use approval, so check the current Winnipeg Zoning By-law or ask the City before you design."
+      },
+      {
+        "q": "Do I need a permit to convert a house to a duplex or triplex in Winnipeg?",
+        "a": "Yes. Building permits apply to a duplex or triplex conversion as to a suite, but it is a different approval. The City's change-of-use building permit form covers two-family homes, triplexes and fourplexes, asks whether you need a development permit, and wants floor plans with fire and sound separation details. Ask the City which route fits your lot."
+      },
+      {
+        "q": "What should I check before turning a basement into a legal suite in Winnipeg?",
+        "a": "Check the ceiling height, including beams or ducts that lower it, and whether egress windows are large enough for bedrooms; new openings in a foundation wall call for engineered drawings. Look for moisture and foundation cracks, since active leaks or cracks go to a specialist first. Plan for a smoke-tight barrier, fire protection, exits and sound control."
+      },
+      {
+        "q": "How do I choose a builder for adding rental units in Winnipeg?",
+        "a": "Choose a builder who can give references for permitted suite work, which you can check in the City's permit search, and walk you through zoning and permit steps before pricing. Ask for a detailed written quote with allowances listed and realistic timelines, including permit review time, and look the company up through WCB's clearance search and the Companies Office."
+      }
+    ],
+    "answer": "Winnipeg's June 2025 zoning changes allow two-, three- and four-unit homes as of right in many neighbourhoods, so converting a house to a duplex may be possible on your lot. Height, setback and landscaping rules still apply. Confirm the zoning with the City first, then plan for Manitoba Building Code items and the permits.",
+    "sources": [
+      {
+        "label": "City of Winnipeg: Zoning changes to accommodate infill housing",
+        "url": "https://www.winnipeg.ca/building-development/housing/housing-accelerator-fund/infill-housing",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Housing Accelerator Fund",
+        "url": "https://www.winnipeg.ca/building-development/housing/housing-accelerator-fund",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Secondary suites",
+        "url": "https://www.winnipeg.ca/building-development/building-renovating/home-improvement-projects/secondary-suites",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Building permit application form, change of use, single/two-family dwelling",
+        "url": "https://legacy.winnipeg.ca/ppd/Documents/permits/Change-of-Use-Single-Two-Family-Dwelling-Building-Permit-Application-Form.pdf",
+        "accessed": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "slug": "brick-repointing-cost-winnipeg-walk-ups",
+    "title": "Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill",
+    "metaTitle": "Brick Repointing Cost in Winnipeg Walk-Ups: What Drives It",
+    "metaDescription": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+    "excerpt": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "readMinutes": 7,
+    "hero": null,
+    "heroSrc": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-880.6aad9ce7.webp",
+    "heroSrcSet": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-480.888b9f42.webp 480w, /images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-880.6aad9ce7.webp 880w, /images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1320.e253799a.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-480.17f74be5.avif 480w, /images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-880.7071da39.avif 880w, /images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1320.925d28bc.avif 1320w",
+    "ogImage": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1200x630.26c91eba.jpg",
+    "schemaImages": [
+      "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1200x675.4a350c3a.jpg",
+      "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1200x900.5ffe2b65.jpg",
+      "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1200x1200.ecf5d526.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Mason's trowel repointing mortar joints on an old red brick wall",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/masonry-stucco"
+    ],
+    "ctaService": "/services/masonry-stucco",
+    "ctaPrimary": "visit",
+    "cluster": "masonry-envelope",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "No reliable brick repointing cost exists for Winnipeg without seeing the wall, because the price depends on how much mortar has failed, what caused it and how the wall can be reached."
+      },
+      {
+        "t": "h2",
+        "x": "Winnipeg's brick legacy"
+      },
+      {
+        "t": "p",
+        "x": "Many of Winnipeg's brick apartment buildings are decades old, from walk-ups in neighbourhoods like Wolseley, West Broadway and Osborne Village to mid-century buildings across the city. They are often well located and full of character. [CMHC's 2025 report](https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf) says Winnipeg vacancy rose most in pre-1960 buildings."
+      },
+      {
+        "t": "p",
+        "x": "But Winnipeg's climate is hard on masonry. When water gets into brick or mortar and freezes, it expands, gradually cracking and breaking down the masonry."
+      },
+      {
+        "t": "h2",
+        "x": "Signs of masonry trouble"
+      },
+      {
+        "t": "p",
+        "x": "Property managers should watch for:"
+      },
+      {
+        "t": "li",
+        "x": "**Spalling:** the face of the brick flaking or breaking off."
+      },
+      {
+        "t": "li",
+        "x": "**Cracked or missing mortar,** especially at parapets, chimneys and corners."
+      },
+      {
+        "t": "li",
+        "x": "**Stair-step cracks** following mortar joints, which can indicate movement."
+      },
+      {
+        "t": "li",
+        "x": "**Bulging or leaning walls.**"
+      },
+      {
+        "t": "li",
+        "x": "**Efflorescence:** white salt deposits showing water moving through the wall."
+      },
+      {
+        "t": "li",
+        "x": "**Interior water staining** near exterior walls."
+      },
+      {
+        "t": "li",
+        "x": "**Loose bricks** at parapets, lintels or balconies, which can be a safety hazard."
+      },
+      {
+        "t": "p",
+        "x": "Some of these are cosmetic. Others point to structural problems that need prompt attention. Bulging or leaning walls and stair-step cracks can point to movement, so get a structural engineer's assessment first."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: deferred masonry gets more expensive every winter"
+      },
+      {
+        "t": "p",
+        "x": "Masonry problems rarely stay small. Every winter, water in a cracked joint freezes, opens the crack further and lets in more water. A small repointing repair today can turn into a rebuild of a wall section within a few winters."
+      },
+      {
+        "t": "p",
+        "x": "There is also a safety issue. Falling brick from parapets or façades can injure people and expose owners to liability."
+      },
+      {
+        "t": "p",
+        "x": "**Masonry repairs** for older buildings typically include:"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Repair",
+          "When it's needed"
+        ],
+        "rows": [
+          [
+            "Repointing",
+            "Mortar joints cracked, eroded or missing"
+          ],
+          [
+            "Brick replacement",
+            "Spalled or broken bricks"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "On older brick, the mortar matters. [National Research Council guidance](https://nrc-publications.canada.ca/eng/view/ft/?id=cf8bdb19-c68d-4a05-83b2-a7545a2a7422) says repointing mortar should be weaker than the brick or stone and no stronger than the existing mortar, or the masonry can spall."
+      },
+      {
+        "t": "p",
+        "x": "Loose or leaning parapets, failing lintels, cracked chimneys and any crack that points to movement need a qualified professional's assessment before repairs are scoped."
+      },
+      {
+        "t": "h2",
+        "x": "What affects the cost of repointing?"
+      },
+      {
+        "t": "p",
+        "x": "It depends on the size of the damage, what caused it, access to the wall and how much finishing the repair needs to blend in. In practice, that means:"
+      },
+      {
+        "t": "li",
+        "x": "**How much has failed:** a few joints, or a whole elevation."
+      },
+      {
+        "t": "li",
+        "x": "**The cause:** gutters, flashing or grading that let water in may need attention too."
+      },
+      {
+        "t": "li",
+        "x": "**Access:** how the wall can be reached, and what sits below it."
+      },
+      {
+        "t": "li",
+        "x": "**Matching:** how much brick needs replacing, and how closely mortar and brick can be matched."
+      },
+      {
+        "t": "li",
+        "x": "**Testing:** older materials may need [asbestos testing](/blog/asbestos-testing-before-renovating-manitoba) before work starts."
+      },
+      {
+        "t": "li",
+        "x": "**Season:** winter work means enclosing and heating the area, which adds cost."
+      },
+      {
+        "t": "p",
+        "x": "Our cost guide explains [what moves the price of a renovation](/renovation-cost-winnipeg#cost-drivers). A free written quote after an on-site visit spells out what gets removed and rebuilt."
+      },
+      {
+        "t": "h2",
+        "x": "Paying for it under rent rules"
+      },
+      {
+        "t": "p",
+        "x": "Manitoba's [2027 rent guideline is 3%](https://www.gov.mb.ca/cca/rtb/rentincreaseguideline/currentrentguideline.html), and January 2027 brings more units under regulation, when the [exemption threshold rises to $2,000](https://news.gov.mb.ca/news/?archive=&item=75138). That limits how quickly owners can recover large capital costs through normal increases."
+      },
+      {
+        "t": "p",
+        "x": "The province still lets landlords apply for an [above-guideline increase](https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html), but on October 30, 2026, Manitoba [cut the share of capital costs that counts by 40%](https://news.gov.mb.ca/news/?archive=&item=75837), [to 20%, 15%, 10% or 7.5% of the cost](https://web2.gov.mb.ca/laws/regs/annual/2026/116.php), depending on the item. Only 7.5% of foundation and masonry cost now counts, down from 1/8 (12.5%)."
+      },
+      {
+        "t": "p",
+        "x": "So a masonry job adds 40% less to the allowable increase for the complex than it did before."
+      },
+      {
+        "t": "p",
+        "x": "A tenant also [owes none of a proposed above-guideline increase](https://www.gov.mb.ca/cca/rtb/) until the Branch issues an order, a change made on October 20, 2026. Claims cover [only costs already paid or billed](https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf), and [any rebates must be listed](https://www.gov.mb.ca/cca/rtb/resource_list/aguideforlandlords_cover.pdf). Owners planning major masonry work should:"
+      },
+      {
+        "t": "oli",
+        "x": "Get a detailed, itemized scope from the contractor."
+      },
+      {
+        "t": "oli",
+        "x": "Keep invoices, permits and photos."
+      },
+      {
+        "t": "oli",
+        "x": "Review the Residential Tenancies Branch requirements before starting."
+      },
+      {
+        "t": "p",
+        "x": "This is general information, not legal, tax or financial advice. Check your own case with the Residential Tenancies Branch, an accountant or a lawyer."
+      },
+      {
+        "t": "h2",
+        "x": "Building a masonry plan"
+      },
+      {
+        "t": "oli",
+        "x": "**Have a qualified person inspect every elevation,** including parapets and chimneys, from a lift or with drone photos where needed."
+      },
+      {
+        "t": "oli",
+        "x": "**Classify issues** as safety, structural or cosmetic."
+      },
+      {
+        "t": "oli",
+        "x": "**Address safety issues immediately,** and keep people clear of anything that could fall."
+      },
+      {
+        "t": "oli",
+        "x": "**Take structural questions to a structural engineer first,** then plan repairs for the next construction season."
+      },
+      {
+        "t": "oli",
+        "x": "**Schedule cosmetic work** with other projects to reduce mobilization costs."
+      },
+      {
+        "t": "oli",
+        "x": "**Re-inspect regularly,** at least every few years."
+      },
+      {
+        "t": "p",
+        "x": "Masonry work in Winnipeg is seasonal, as mortar needs suitable temperatures to cure. Planning and pricing over the winter allows work to start as soon as weather permits."
+      },
+      {
+        "t": "h2",
+        "x": "What a typical brick repointing project looks like"
+      },
+      {
+        "t": "p",
+        "x": "As a general illustration, a three-storey walk-up with failed mortar on one elevation might start with a detailed inspection, followed by repointing of the affected elevation and replacement of spalled bricks. Work is often completed from scaffolding or a lift during warmer months."
+      },
+      {
+        "t": "p",
+        "x": "Residents can often stay in place, with some disruption from noise and access restrictions near the work area. Clear communication with tenants helps the project run smoothly."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Winnipeg's older brick buildings are valuable, but they need care. Masonry repair, planned and documented, protects residents, preserves the building and keeps your records ready for an above-guideline application under Manitoba's rent rules."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders repairs and refreshes brick, stone and stucco on Winnipeg homes and commercial buildings, including repointing with a mortar suited to the brick and resetting or replacing loose, cracked or spalled brick. We look for the cause before we patch it, and a wall that is moving goes to a structural engineer first."
+      },
+      {
+        "t": "p",
+        "x": "**Seeing cracks or loose brick?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders. We'll look at the damage and its cause, tell you plainly whether it needs repair, refinishing or an engineer first, and send a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Winnipeg's Housing Starts Boom and the Older Rental Problem](/blog/winnipeg-housing-starts-older-rental-buildings)"
+      }
+    ],
+    "faqsTitle": "Brick repointing questions",
+    "faqs": [
+      {
+        "q": "What drives the cost of brick repointing in Winnipeg?",
+        "a": "The price depends on how much mortar has failed, what caused it, how the wall can be reached and how closely mortar and brick can be matched. Gutters, flashing or grading that let water in may need attention too, older materials may need asbestos testing, and winter work means enclosing and heating the area, which adds cost."
+      },
+      {
+        "q": "How does freeze-thaw damage brick in Winnipeg?",
+        "a": "When water gets into brick or mortar and freezes, it expands, gradually cracking and breaking down the masonry. Every winter, water in a cracked joint freezes, opens the crack further and lets in more water, so a small repointing repair today can turn into a rebuild of a wall section within a few winters."
+      },
+      {
+        "q": "What mortar should be used to repoint old brick?",
+        "a": "A mortar weaker than the brick or stone and no stronger than the existing mortar, according to National Research Council guidance. Otherwise the masonry can spall, with the face of the brick flaking or breaking off. Masonry repairs for older buildings typically include replacing spalled or broken bricks."
+      },
+      {
+        "q": "How much masonry cost counts toward an above-guideline rent increase in Manitoba?",
+        "a": "Only 7.5% of foundation and masonry cost now counts, down from 1/8 (12.5%), after Manitoba cut the share of capital costs that counts by 40% on October 30, 2026. Claims cover only costs already paid or billed. This is general information, so check your own case with the Residential Tenancies Branch, an accountant or a lawyer."
+      }
+    ],
+    "answer": "Many of Winnipeg's brick apartment buildings are decades old, and freeze-thaw cycles take a toll on their masonry. No reliable repointing price exists without seeing the wall, because damage, access and finishing vary. With rent increases capped and capital recovery cut, owners need a plan to fund repairs before small problems grow.",
+    "sources": [
+      {
+        "label": "Manitoba Residential Tenancies Branch: Current rent increase guideline",
+        "url": "https://www.gov.mb.ca/cca/rtb/rentincreaseguideline/currentrentguideline.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: 2027 rent guideline and exemption threshold news release",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75138",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: News release on above-guideline rent increases (Oct 20, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75837",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: M.R. 116/2026, Residential Rent Regulation amendment",
+        "url": "https://web2.gov.mb.ca/laws/regs/annual/2026/116.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Home page notice on above-guideline increases",
+        "url": "https://www.gov.mb.ca/cca/rtb/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above-guideline increases",
+        "url": "https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above Guideline Rent Increases fact sheet",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: A Landlord's Guide, which still shows the old fractions",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aguideforlandlords_cover.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CMHC: 2025 Rental Market Report",
+        "url": "https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "National Research Council Canada: Repointing mortars for older masonry buildings (Construction Technology Update No. 67)",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=cf8bdb19-c68d-4a05-83b2-a7545a2a7422",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Health Canada: health risks of asbestos",
+        "url": "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2027-01-01"
+  },
+  {
+    "slug": "apartment-lobby-renovation-ideas",
+    "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+    "metaTitle": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+    "metaDescription": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+    "excerpt": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-880.4645b3f6.webp",
+    "heroSrcSet": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-480.0a648dd8.webp 480w, /images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-880.4645b3f6.webp 880w, /images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1320.29230850.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-480.e1ff94cf.avif 480w, /images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-880.5165ce95.avif 880w, /images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1320.a6e7e230.avif 1320w",
+    "ogImage": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1200x630.4179059e.jpg",
+    "schemaImages": [
+      "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1200x675.b204febf.jpg",
+      "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1200x900.85a678ab.jpg",
+      "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1200x1200.d14091db.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Hotel-style apartment lobby with lounge chairs, warm lighting and a stone feature wall",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations",
+      "/services/restaurant-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "Why shared spaces matter more now"
+      },
+      {
+        "t": "p",
+        "x": "Winnipeg tenants may have more choices, which makes apartment lobby renovation ideas worth a closer look. By October 2026, [liv.rent's report](https://liv.rent/blog/?p=69631) showed unfurnished one-bedroom asking rents down three months in a row, and the [City of Winnipeg](https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth) reported housing completions up 52.7% in the first seven months of the year."
+      },
+      {
+        "t": "p",
+        "x": "In offices, [CBRE's January 2026 outlook](https://www.cbre.com/insights/articles/whats-ahead-for-winnipeg-commercial-real-estate-in-2026) describes a flight to quality, with tenants moving up to Class A buildings. New buildings often set the standard with attractive lobbies, lounges, package rooms and well-lit corridors. Older buildings have to compete."
+      },
+      {
+        "t": "h2",
+        "x": "The hospitality mindset"
+      },
+      {
+        "t": "p",
+        "x": "Hotels design for experience. Every surface a guest sees and touches is chosen to create an impression and stand up to heavy use. Key principles:"
+      },
+      {
+        "t": "oli",
+        "x": "**The arrival moment matters most.** The entrance and lobby set expectations."
+      },
+      {
+        "t": "oli",
+        "x": "**Consistency builds trust.** Hallways, elevators and doors should look cared for throughout."
+      },
+      {
+        "t": "oli",
+        "x": "**Durability is design.** Finishes must look good after years of use."
+      },
+      {
+        "t": "oli",
+        "x": "**Lighting changes everything.** Good lighting makes spaces feel safe and welcoming."
+      },
+      {
+        "t": "oli",
+        "x": "**Details signal care.** Clean doors, consistent hardware and fresh paint show attention."
+      },
+      {
+        "t": "h2",
+        "x": "Lobby renovation ideas for apartment and office buildings"
+      },
+      {
+        "t": "p",
+        "x": "[Hospitality remodelling](/services/restaurant-renovations#hotels) principles translate well to residential and commercial shared spaces:"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Space",
+          "Hotel approach",
+          "Building application"
+        ],
+        "rows": [
+          [
+            "Entrance",
+            "Welcoming, well-lit, easy to navigate",
+            "New entry doors, vestibule finishes, signage"
+          ],
+          [
+            "Lobby",
+            "Comfortable, attractive, durable",
+            "Flooring, paint, feature walls, seating area"
+          ],
+          [
+            "Corridors",
+            "Consistent, quiet, well maintained",
+            "Durable flooring, scrubbable paint, matching suite doors"
+          ],
+          [
+            "Amenity rooms",
+            "Purposeful and flexible",
+            "Lounge, work-from-home space, package room"
+          ],
+          [
+            "Washrooms (offices)",
+            "Clean and modern",
+            "Updated finishes and fixtures"
+          ]
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Our view: shared spaces are a high-value upgrade"
+      },
+      {
+        "t": "p",
+        "x": "For a building owner, upgrading shared spaces has a major advantage over unit work: every tenant benefits. A refreshed lobby and corridors can improve how every resident or office tenant feels about the building, and every prospective tenant sees them on a tour."
+      },
+      {
+        "t": "p",
+        "x": "Shared-space projects can also be easier to schedule. They can often be done without entering units, and work can be phased floor by floor."
+      },
+      {
+        "t": "h2",
+        "x": "Finish choices that last"
+      },
+      {
+        "t": "p",
+        "x": "Hotels choose finishes for durability, and property managers should too:"
+      },
+      {
+        "t": "li",
+        "x": "**Flooring:** commercial-grade LVP or carpet tile handles heavy traffic and is easy to replace in sections."
+      },
+      {
+        "t": "li",
+        "x": "**Paint:** scrubbable, high-durability finishes in corridors and lobbies."
+      },
+      {
+        "t": "li",
+        "x": "**Doors:** solid-core suite doors can reduce noise and look better over time, but suite doors are often part of the fire separation, so check requirements before replacing them."
+      },
+      {
+        "t": "li",
+        "x": "**Wall protection:** corner guards and durable wall surfaces in high-traffic areas."
+      },
+      {
+        "t": "h2",
+        "x": "Learning from the hospitality sector"
+      },
+      {
+        "t": "p",
+        "x": "Hotels often renovate in phases, by room, floor or wing, so the rest of the property keeps operating. Property managers can use the same approach: plan a refresh cycle for shared spaces every several years, rather than waiting until they look worn."
+      },
+      {
+        "t": "h2",
+        "x": "Questions to ask before starting"
+      },
+      {
+        "t": "p",
+        "x": "Before remodelling shared spaces, property managers should ask: What do prospective tenants notice on tours? What do current tenants complain about? Which areas show the most wear? What do competing buildings offer? And what budget is available this year and over the next several years?"
+      },
+      {
+        "t": "p",
+        "x": "The answers will point to where a refresh will have the most impact."
+      },
+      {
+        "t": "p",
+        "x": "Then check the rules. The City's [commercial alteration guide](https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf) says cosmetic work such as flooring and painting needs no building permit, though minor electrical, plumbing or ventilation work needs a trade permit. In larger buildings (Part 3 of the building code), significant changes to exits, lobbies used as exits, public corridors or fire separations need an architect or engineer."
+      },
+      {
+        "t": "p",
+        "x": "In an older building, [test old flooring and adhesive for asbestos](/blog/asbestos-testing-before-renovating-manitoba) before it comes up."
+      },
+      {
+        "t": "h2",
+        "x": "A phased refresh plan"
+      },
+      {
+        "t": "p",
+        "x": "A practical approach for many buildings is a three-stage refresh. First, the entrance and lobby, because they affect every visit and tour. Second, the corridors, floor by floor, with [durable flooring](/services/flooring), fresh paint and consistent suite doors. Third, amenity spaces such as a lounge, package room or shared work area, if the building has room."
+      },
+      {
+        "t": "p",
+        "x": "Each stage delivers a visible improvement, and the work can be spread across one or more budget years. Starting with the entrance also gives leasing staff something new to show on tours, while later stages are planned and priced."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Shared spaces shape how people feel about a building. By borrowing the hospitality approach, focusing on arrival, consistency, durability and detail, property managers can make older buildings more competitive without renovating every unit. Small, consistent improvements, renewed on a regular cycle, can do more for a building's reputation than one large renovation followed by years of neglect."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders renovates restaurants, cafés, bars and hotels in Winnipeg and nearby communities, including hotel corridors, lobbies and common areas, phased so the rest of the property keeps welcoming guests. We also quote common areas, washrooms and multi-unit upgrades for property managers and building owners, with flooring, exterior doors, windows and interior demolition among the work we do."
+      },
+      {
+        "t": "p",
+        "x": "**Ready to upgrade your building's shared spaces?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Hotel lobby and corridor renovations](/services/restaurant-renovations#hotels) · [Commercial interior design: function and looks](/blog/how-to-balance-functionality-and-aesthetics-in-a-commercial-space) · [Winnipeg's Housing Starts Boom and the Older Rental Problem](/blog/winnipeg-housing-starts-older-rental-buildings)"
+      }
+    ],
+    "faqsTitle": "Lobby and common area questions",
+    "faqs": [
+      {
+        "q": "Do you need a building permit to renovate an apartment lobby in Winnipeg?",
+        "a": "Not for cosmetic work. The City's commercial alteration guide says flooring and painting need no building permit, though minor electrical, plumbing or ventilation work needs a trade permit. In larger buildings (Part 3 of the building code), significant changes to exits, lobbies used as exits, public corridors or fire separations need an architect or engineer."
+      },
+      {
+        "q": "What finishes hold up best in apartment lobbies and corridors?",
+        "a": "Commercial-grade LVP or carpet tile handles heavy traffic and is easy to replace in sections. Use scrubbable, high-durability paint finishes in corridors and lobbies, with corner guards and durable wall surfaces in high-traffic areas. Solid-core suite doors can reduce noise, but suite doors are often part of the fire separation, so check requirements before replacing them."
+      },
+      {
+        "q": "In what order should you renovate an apartment building's common areas?",
+        "a": "For many buildings, a practical approach is a three-stage refresh: first the entrance and lobby, because they affect every visit and tour; second the corridors, floor by floor, with durable flooring, fresh paint and consistent suite doors; third amenity spaces such as a lounge, package room or shared work area, if the building has room."
+      },
+      {
+        "q": "Why renovate apartment common areas instead of individual units?",
+        "a": "Because every tenant benefits. A refreshed lobby and corridors can improve how every resident or office tenant feels about the building, and every prospective tenant sees them on a tour. Shared-space projects can also be easier to schedule, since they can often be done without entering units, and work can be phased floor by floor."
+      }
+    ],
+    "answer": "Useful apartment lobby renovation ideas come straight from hotels: a welcoming, well-lit entrance, consistent corridors and doors, durable finishes and small details that signal care. With rents softening and new buildings opening, property managers can use this hospitality playbook to make shared spaces work harder without renovating every unit.",
+    "sources": [
+      {
+        "label": "liv.rent: October 2026 Winnipeg rent report",
+        "url": "https://liv.rent/blog/?p=69631",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Winnipeg leads major Canadian cities in housing growth",
+        "url": "https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CBRE: What's ahead for Winnipeg commercial real estate in 2026 (Jan 15, 2026)",
+        "url": "https://www.cbre.com/insights/articles/whats-ahead-for-winnipeg-commercial-real-estate-in-2026",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Guide to the Commercial Alteration Design Summary",
+        "url": "https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
+    "slug": "tenant-retention-upgrades-lease-renewal",
+    "title": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+    "metaTitle": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+    "metaDescription": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+    "excerpt": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-31",
+    "updated": "2026-12-31",
+    "readMinutes": 5,
+    "hero": null,
+    "heroSrc": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-880.62d463f9.webp",
+    "heroSrcSet": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-480.1c2a5cc6.webp 480w, /images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-880.62d463f9.webp 880w, /images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1320.278997bc.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-480.fb3a586a.avif 480w, /images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-880.a38bcd11.avif 880w, /images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1320.a101fe0b.avif 1320w",
+    "ogImage": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1200x630.58699e1f.jpg",
+    "schemaImages": [
+      "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1200x675.2d8769dc.jpg",
+      "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1200x900.b1b895ad.jpg",
+      "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1200x1200.8f36a248.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Bright kitchen with light wood cabinets, stainless appliances and wood-look flooring",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Keeping a good tenant is often cheaper than finding a new one. Every move-out brings vacant days, cleaning, paint, repairs, marketing and leasing time. The right tenant retention upgrades give that tenant a reason to stay."
+      },
+      {
+        "t": "p",
+        "x": "In Winnipeg, where more units come under rent regulation in 2027 and the guideline is 3%, turning a regulated unit over just to reset rent has limited upside in a complex of four or more units, because rent for the new tenant is capped at the average of similar units in the complex."
+      },
+      {
+        "t": "p",
+        "x": "With three units or fewer, the landlord sets the amount, but a vacancy still costs money. That makes renewal upgrades worth a place in a building owner's budget. These rent rules cover residential units only, but a commercial vacancy costs money too."
+      },
+      {
+        "t": "h2",
+        "x": "Why tenant retention upgrades can beat rent discounts"
+      },
+      {
+        "t": "p",
+        "x": "A rent discount lowers your income every month. An upgrade is a one-time cost that stays with the unit and makes it easier to lease next time too. Tenants value improvements they see and use every day."
+      },
+      {
+        "t": "h2",
+        "x": "Residential renewal upgrades"
+      },
+      {
+        "t": "p",
+        "x": "Offer one upgrade with a renewal, chosen from a short menu:"
+      },
+      {
+        "t": "li",
+        "x": "New flooring in a high-wear room"
+      },
+      {
+        "t": "li",
+        "x": "Fresh paint in one or two rooms of their choice"
+      },
+      {
+        "t": "li",
+        "x": "New appliance (dishwasher, microwave, range)"
+      },
+      {
+        "t": "li",
+        "x": "Updated light fixtures or ceiling fans"
+      },
+      {
+        "t": "li",
+        "x": "[Bathroom](/services/bathroom-renovations) refresh: new vanity light, mirror, faucet and fresh caulking"
+      },
+      {
+        "t": "li",
+        "x": "New window coverings, or weatherstripping to cut winter drafts"
+      },
+      {
+        "t": "p",
+        "x": "Letting residents choose makes the offer feel personal."
+      },
+      {
+        "t": "p",
+        "x": "In a building built or renovated before 1990, check for asbestos before old flooring, plaster or caulking is disturbed, especially with a tenant living in the unit. Our guide covers [asbestos testing before you renovate](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "h2",
+        "x": "Commercial renewal upgrades"
+      },
+      {
+        "t": "p",
+        "x": "For [office](/services/office-renovations), [retail](/services/retail-renovations) and [medical](/services/medical-dental-office-renovations) tenants, renewal is the moment to negotiate improvements:"
+      },
+      {
+        "t": "li",
+        "x": "**Refresh the suite:** new carpet tile, paint and lighting."
+      },
+      {
+        "t": "li",
+        "x": "**Reconfigure:** add a meeting room, open up workstations or create a reception area."
+      },
+      {
+        "t": "li",
+        "x": "**Upgrade washrooms and kitchenettes** in older suites."
+      },
+      {
+        "t": "li",
+        "x": "**Improve comfort:** fix hot and cold spots, upgrade controls."
+      },
+      {
+        "t": "p",
+        "x": "Structure it as a [tenant improvement allowance](/blog/tenant-improvement-allowance-winnipeg) tied to a longer renewal term, so the investment pays back over the lease."
+      },
+      {
+        "t": "h2",
+        "x": "How to plan renewal upgrades"
+      },
+      {
+        "t": "oli",
+        "x": "**Start about 120 days before lease end.** Manitoba landlords must give a residential fixed-term tenant a renewal at least three months before the agreement ends, so leave time to discuss, price and schedule the work before then."
+      },
+      {
+        "t": "oli",
+        "x": "**Ask what matters to the tenant.** A quick question often reveals an easy win."
+      },
+      {
+        "t": "oli",
+        "x": "**Get firm pricing** before you make the offer, so the numbers work."
+      },
+      {
+        "t": "oli",
+        "x": "**Schedule work around the tenant:** evenings, weekends, or one room at a time. The Residential Tenancies Act limits when a landlord can enter an occupied unit, so get the tenant's agreement on dates and times first."
+      },
+      {
+        "t": "oli",
+        "x": "**Standardize finishes** across your portfolio to control costs and simplify future repairs."
+      },
+      {
+        "t": "h2",
+        "x": "What to track"
+      },
+      {
+        "t": "li",
+        "x": "Renewal rate before and after offering upgrades"
+      },
+      {
+        "t": "li",
+        "x": "Average cost of an upgrade vs. average cost of a turnover"
+      },
+      {
+        "t": "li",
+        "x": "Vacant days per unit per year"
+      },
+      {
+        "t": "p",
+        "x": "Those numbers will tell you whether the program is paying for itself."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Renewal upgrades can keep good tenants, improve your units and avoid the costs of turnover. They're one of the most practical things a building owner can budget for."
+      },
+      {
+        "t": "p",
+        "x": "**Planning renewal upgrades?** Bridgeland Builders quotes common areas, washrooms and multi-unit upgrades for property managers and building owners, and commercial work can be scheduled in the evenings and on weekends. You get a free written quote after the visit. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "General information, not legal, tax or financial advice. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg) · [Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies](/blog/winnipeg-landlords-longer-tenancies)"
+      }
+    ],
+    "faqsTitle": "Lease renewal upgrade questions",
+    "faqs": [
+      {
+        "q": "Are lease renewal upgrades better than a rent discount?",
+        "a": "They can be. A rent discount lowers your income every month, while an upgrade is a one-time cost that stays with the unit and makes it easier to lease next time too. Tenants value improvements they see and use every day, which gives a good tenant a reason to stay."
+      },
+      {
+        "q": "When should a Manitoba landlord start planning renewal upgrades?",
+        "a": "About 120 days before the lease ends. Manitoba landlords must give a residential fixed-term tenant a renewal at least three months before the agreement ends, so starting early leaves time to discuss, price and schedule the work before then. Get firm pricing before making the offer, so the numbers work."
+      },
+      {
+        "q": "Is it worth turning over a rent-regulated unit in Winnipeg just to reset the rent?",
+        "a": "It has limited upside in a complex of four or more units, because rent for the new tenant is capped at the average of similar units in the complex. With three units or fewer, the landlord sets the amount, but a vacancy still costs money. Have the Residential Tenancies Branch confirm how the rules apply to your building."
+      },
+      {
+        "q": "What lease renewal upgrades can landlords offer commercial tenants?",
+        "a": "For office, retail and medical tenants, options include refreshing the suite with new carpet tile, paint and lighting, adding a meeting room or reception area, upgrading washrooms and kitchenettes in older suites, and fixing hot and cold spots. Structure them as a tenant improvement allowance tied to a longer renewal term, so the investment pays back over the lease."
+      }
+    ],
+    "answer": "Tenant retention upgrades are improvements offered at renewal that give a good tenant a reason to stay, such as new flooring in a high-wear room, fresh paint or a bathroom refresh. For commercial tenants, a refreshed suite tied to a longer term does the same job. Every move-out costs vacant days, cleaning, repairs and leasing time.",
+    "sources": [
+      {
+        "label": "Manitoba Residential Tenancies Branch: current rent increase guideline",
+        "url": "https://www.gov.mb.ca/cca/rtb/rentincreaseguideline/currentrentguideline.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Historic Expansion of Rent Control Effective Jan. 1, 2027 (Sept 3, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75138",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: The Residential Tenancies Act",
+        "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/r119.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Residential Tenancies Branch guidebook: rent increases for a new tenant",
+        "url": "https://www.gov.mb.ca/cca/rtb/ot/gbook/s13rentreg_rentincreasenewt7.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above Guideline Rent Increases fact sheet, renewal timing",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Workplace Safety and Health: asbestos FAQs",
+        "url": "https://www.gov.mb.ca/labour/safety/faq/asbestos.html",
+        "accessed": "2026-11-05"
+      },
+      {
+        "label": "Health Canada: health risks of asbestos",
+        "url": "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2027-01-01"
+  },
+  {
     "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
     "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
     "metaTitle": "How to Vet Commercial Renovation Contractors in Winnipeg",
@@ -705,7 +1789,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg)"
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg) · [Tenant Retention Upgrades That Pay Off at Lease Renewal](/blog/tenant-retention-upgrades-lease-renewal)"
       }
     ],
     "faqsTitle": "Longer tenancy questions",
@@ -994,7 +2078,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank)"
+        "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill](/blog/brick-repointing-cost-winnipeg-walk-ups)"
       }
     ],
     "faqsTitle": "Portage Place redevelopment questions",
@@ -2309,7 +3393,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba)"
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba) · [Brick repointing on Winnipeg walk-ups](/blog/brick-repointing-cost-winnipeg-walk-ups)"
       }
     ],
     "faqsTitle": "Older rental building questions",
@@ -2508,7 +3592,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "That is why [window and door installations](/services/windows-and-doors) deserve a bigger place in retention planning. A new window or entry door is something tenants notice every day. It can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors."
+        "x": "That is why [window and door installations](/services/windows-and-doors) deserve a bigger place in [retention planning](/blog/tenant-retention-upgrades-lease-renewal). A new window or entry door is something tenants notice every day. It can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors."
       },
       {
         "t": "h2",
@@ -3089,7 +4173,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Tenant Retention Upgrades That Pay Off at Lease Renewal](/blog/tenant-retention-upgrades-lease-renewal) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
       }
     ],
     "faqsTitle": "Rent concession questions",

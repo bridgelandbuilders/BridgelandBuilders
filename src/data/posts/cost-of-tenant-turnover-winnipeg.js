@@ -109,7 +109,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "That is why [window and door installations](/services/windows-and-doors) deserve a bigger place in retention planning. A new window or entry door is something tenants notice every day. It can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors."
+      "x": "That is why [window and door installations](/services/windows-and-doors) deserve a bigger place in [retention planning](/blog/tenant-retention-upgrades-lease-renewal). A new window or entry door is something tenants notice every day. It can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors."
     },
     {
       "t": "h2",

@@ -8,12 +8,16 @@
     "updated": "2026-12-02"
   },
   "/blog": {
-    "hash": "e1a94dde952016be",
+    "hash": "ffdba783ccbb9589",
     "updated": "2026-11-05"
   },
   "/blog/agent-scripts-homes-that-need-work-winnipeg": {
     "hash": "b60d35cf69d30bd8",
     "updated": "2026-12-04"
+  },
+  "/blog/apartment-lobby-renovation-ideas": {
+    "hash": "14c9b20b8064a24a",
+    "updated": "2026-12-31"
   },
   "/blog/asbestos-testing-before-renovating-manitoba": {
     "hash": "c63a668c0554c12a",
@@ -34,6 +38,10 @@
   "/blog/basement-suite-rental-income-winnipeg": {
     "hash": "9ca376e8ab91d993",
     "updated": "2026-10-23"
+  },
+  "/blog/brick-repointing-cost-winnipeg-walk-ups": {
+    "hash": "55c665a2babfafdf",
+    "updated": "2026-12-31"
   },
   "/blog/builders-lien-holdback-manitoba": {
     "hash": "d33c90f359b0f4e7",
@@ -75,6 +83,10 @@
     "hash": "6bb06ebcdd0c78c9",
     "updated": "2026-12-10"
   },
+  "/blog/convert-house-to-duplex-winnipeg": {
+    "hash": "dc93afe39ff5fa0c",
+    "updated": "2026-12-31"
+  },
   "/blog/cost-of-tenant-turnover-winnipeg": {
     "hash": "9a985ba1aafc63cd",
     "updated": "2026-12-10"
@@ -100,7 +112,7 @@
     "updated": "2026-10-15"
   },
   "/blog/home-additions-and-zoning-winnipeg": {
-    "hash": "7ad3ef4a483f988e",
+    "hash": "51ecdfcf48b30adb",
     "updated": "2026-10-15"
   },
   "/blog/home-renovation-cost-canada": {
@@ -180,7 +192,7 @@
     "updated": "2026-10-13"
   },
   "/blog/portage-place-redevelopment-downtown-buildings": {
-    "hash": "7169fe57d707cad6",
+    "hash": "d96ed51c414c4df3",
     "updated": "2026-12-24"
   },
   "/blog/pre-listing-renovations-winnipeg": {
@@ -208,7 +220,7 @@
     "updated": "2026-12-02"
   },
   "/blog/rent-concessions-vs-renovations-winnipeg": {
-    "hash": "b0a512c6b35fa4ec",
+    "hash": "7862365675c3a3d1",
     "updated": "2026-12-10"
   },
   "/blog/restaurant-renovation-permits-winnipeg": {
@@ -230,6 +242,10 @@
   "/blog/tenant-improvement-allowance-winnipeg": {
     "hash": "af02332c7296d79b",
     "updated": "2026-12-02"
+  },
+  "/blog/tenant-retention-upgrades-lease-renewal": {
+    "hash": "36b4b57062621c6d",
+    "updated": "2026-12-31"
   },
   "/blog/the-biggest-cost-factors-in-commercial-renovation-projects": {
     "hash": "5becd78032aa7c81",
@@ -272,11 +288,11 @@
     "updated": "2026-12-02"
   },
   "/blog/winnipeg-housing-starts-older-rental-buildings": {
-    "hash": "6cc731059f3ec396",
+    "hash": "6153f904d1166c6a",
     "updated": "2026-12-10"
   },
   "/blog/winnipeg-landlords-longer-tenancies": {
-    "hash": "482fed14c8ebe70c",
+    "hash": "0aee6f7a3eec6498",
     "updated": "2026-12-24"
   },
   "/blog/winnipeg-renovation-permits": {

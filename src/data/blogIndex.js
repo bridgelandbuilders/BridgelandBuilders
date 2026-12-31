@@ -10,6 +10,148 @@
 /** Published posts only (blog-raw status "published"), newest first, card and ranking fields. */
 export const BLOG_CARDS = [
   {
+    "slug": "convert-house-to-duplex-winnipeg",
+    "title": "Convert a House to a Duplex in Winnipeg: Rules and Options",
+    "excerpt": "Many Winnipeg lots can now hold up to four units. Compare duplex and triplex conversions and basement suites, and the permits each one needs.",
+    "category": "Permits & Planning",
+    "date": "2026-12-31",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0668316c",
+        "9d20eb42",
+        "829c5c18"
+      ],
+      "avif": [
+        "0b3338f7",
+        "3fa983a1",
+        "84f90dc3"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Permits & Planning"
+    ],
+    "services": [
+      "/services/basement-suites",
+      "/services/basement-renovations"
+    ],
+    "cluster": "permits-zoning"
+  },
+  {
+    "slug": "brick-repointing-cost-winnipeg-walk-ups",
+    "title": "Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill",
+    "excerpt": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "888b9f42",
+        "6aad9ce7",
+        "e253799a"
+      ],
+      "avif": [
+        "17f74be5",
+        "7071da39",
+        "925d28bc"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "services": [
+      "/services/masonry-stucco"
+    ],
+    "cluster": "masonry-envelope"
+  },
+  {
+    "slug": "apartment-lobby-renovation-ideas",
+    "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+    "excerpt": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0a648dd8",
+        "4645b3f6",
+        "29230850"
+      ],
+      "avif": [
+        "e1ff94cf",
+        "5165ce95",
+        "a6e7e230"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "services": [
+      "/services/commercial-renovations",
+      "/services/restaurant-renovations"
+    ],
+    "cluster": "rental-buildings"
+  },
+  {
+    "slug": "tenant-retention-upgrades-lease-renewal",
+    "title": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+    "excerpt": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "1c2a5cc6",
+        "62d463f9",
+        "278997bc"
+      ],
+      "avif": [
+        "fb3a586a",
+        "a38bcd11",
+        "a101fe0b"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "rental-buildings"
+  },
+  {
     "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
     "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
     "excerpt": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",

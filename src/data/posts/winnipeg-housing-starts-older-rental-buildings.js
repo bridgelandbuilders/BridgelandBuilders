@@ -221,7 +221,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba)"
+      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba) · [Brick repointing on Winnipeg walk-ups](/blog/brick-repointing-cost-winnipeg-walk-ups)"
     }
   ],
   "faqsTitle": "Older rental building questions",

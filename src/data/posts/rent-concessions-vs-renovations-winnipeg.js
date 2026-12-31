@@ -200,7 +200,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
+      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Tenant Retention Upgrades That Pay Off at Lease Renewal](/blog/tenant-retention-upgrades-lease-renewal) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
     }
   ],
   "faqsTitle": "Rent concession questions",
@@ -323,28 +323,28 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "winter-unit-turnover-checklist-winnipeg",
-      "title": "Winter Unit Turnover Checklist for Winnipeg Rentals",
-      "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
+      "slug": "apartment-lobby-renovation-ideas",
+      "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+      "excerpt": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
       "category": "Landlords & Property Managers",
-      "date": "2026-11-19",
-      "readMinutes": 5,
+      "date": "2026-12-31",
+      "readMinutes": 6,
       "image": {
-        "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
+        "base": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "e5763651",
-          "31f92b81",
-          "d0942f83"
+          "0a648dd8",
+          "4645b3f6",
+          "29230850"
         ],
         "avif": [
-          "6ace35ea",
-          "6c6e1c9b",
-          "6a482139"
+          "e1ff94cf",
+          "5165ce95",
+          "a6e7e230"
         ],
         "main": 1
       },

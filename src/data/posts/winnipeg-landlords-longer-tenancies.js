@@ -200,7 +200,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg)"
+      "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg) · [Tenant Retention Upgrades That Pay Off at Lease Renewal](/blog/tenant-retention-upgrades-lease-renewal)"
     }
   ],
   "faqsTitle": "Longer tenancy questions",
@@ -287,6 +287,62 @@ export default {
   ],
   "related": [
     {
+      "slug": "apartment-lobby-renovation-ideas",
+      "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+      "excerpt": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-31",
+      "readMinutes": 6,
+      "image": {
+        "base": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "0a648dd8",
+          "4645b3f6",
+          "29230850"
+        ],
+        "avif": [
+          "e1ff94cf",
+          "5165ce95",
+          "a6e7e230"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
+      "slug": "tenant-retention-upgrades-lease-renewal",
+      "title": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+      "excerpt": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-31",
+      "readMinutes": 5,
+      "image": {
+        "base": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "1c2a5cc6",
+          "62d463f9",
+          "278997bc"
+        ],
+        "avif": [
+          "fb3a586a",
+          "a38bcd11",
+          "a101fe0b"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "rent-concessions-vs-renovations-winnipeg",
       "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
       "excerpt": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
@@ -309,62 +365,6 @@ export default {
           "5e7bd3ca",
           "ed350825",
           "88f7b038"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
-    },
-    {
-      "slug": "manitoba-rent-control-threshold-2000",
-      "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
-      "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
-      "category": "Landlords & Property Managers",
-      "date": "2026-11-26",
-      "readMinutes": 7,
-      "image": {
-        "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "9867f566",
-          "dcfebaa0",
-          "8b284eea"
-        ],
-        "avif": [
-          "e4ee3a68",
-          "a69ae0be",
-          "f86dbf7a"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
-    },
-    {
-      "slug": "winter-unit-turnover-checklist-winnipeg",
-      "title": "Winter Unit Turnover Checklist for Winnipeg Rentals",
-      "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
-      "category": "Landlords & Property Managers",
-      "date": "2026-11-19",
-      "readMinutes": 5,
-      "image": {
-        "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "e5763651",
-          "31f92b81",
-          "d0942f83"
-        ],
-        "avif": [
-          "6ace35ea",
-          "6c6e1c9b",
-          "6a482139"
         ],
         "main": 1
       },

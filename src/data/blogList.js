@@ -31,6 +31,130 @@ export const BLOG_PAGE_SIZE = 12;
 /** The newest published posts (blog-raw status "published"), newest first, as cards. */
 export const BLOG_LIST = [
   {
+    "slug": "convert-house-to-duplex-winnipeg",
+    "title": "Convert a House to a Duplex in Winnipeg: Rules and Options",
+    "excerpt": "Many Winnipeg lots can now hold up to four units. Compare duplex and triplex conversions and basement suites, and the permits each one needs.",
+    "category": "Permits & Planning",
+    "date": "2026-12-31",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0668316c",
+        "9d20eb42",
+        "829c5c18"
+      ],
+      "avif": [
+        "0b3338f7",
+        "3fa983a1",
+        "84f90dc3"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Permits & Planning"
+    ]
+  },
+  {
+    "slug": "brick-repointing-cost-winnipeg-walk-ups",
+    "title": "Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill",
+    "excerpt": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "888b9f42",
+        "6aad9ce7",
+        "e253799a"
+      ],
+      "avif": [
+        "17f74be5",
+        "7071da39",
+        "925d28bc"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
+    "slug": "apartment-lobby-renovation-ideas",
+    "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+    "excerpt": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0a648dd8",
+        "4645b3f6",
+        "29230850"
+      ],
+      "avif": [
+        "e1ff94cf",
+        "5165ce95",
+        "a6e7e230"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
+    "slug": "tenant-retention-upgrades-lease-renewal",
+    "title": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+    "excerpt": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-31",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "1c2a5cc6",
+        "62d463f9",
+        "278997bc"
+      ],
+      "avif": [
+        "fb3a586a",
+        "a38bcd11",
+        "a101fe0b"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
     "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
     "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
     "excerpt": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
@@ -309,135 +433,27 @@ export const BLOG_LIST = [
     "categories": [
       "Winnipeg Market News"
     ]
-  },
-  {
-    "slug": "cost-of-tenant-turnover-winnipeg",
-    "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
-    "excerpt": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
-    "category": "Landlords & Property Managers",
-    "date": "2026-12-10",
-    "readMinutes": 6,
-    "image": {
-      "base": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "fa4aa318",
-        "77b70750",
-        "7fadedc7"
-      ],
-      "avif": [
-        "4aad2e8c",
-        "908121ef",
-        "6fb9632f"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Landlords & Property Managers"
-    ]
-  },
-  {
-    "slug": "commercial-renovation-process",
-    "title": "The Commercial Renovation Process: 9 Steps to Handover",
-    "excerpt": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
-    "category": "Commercial",
-    "date": "2026-12-10",
-    "readMinutes": 4,
-    "image": {
-      "base": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "c3aca01f",
-        "dab0cf04",
-        "851379dc"
-      ],
-      "avif": [
-        "6c9e75fe",
-        "975599a6",
-        "47eb3618"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Commercial"
-    ]
-  },
-  {
-    "slug": "rent-concessions-vs-renovations-winnipeg",
-    "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
-    "excerpt": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
-    "category": "Landlords & Property Managers",
-    "date": "2026-12-10",
-    "readMinutes": 5,
-    "image": {
-      "base": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "5b2497a0",
-        "54487351",
-        "708827a3"
-      ],
-      "avif": [
-        "5e7bd3ca",
-        "ed350825",
-        "88f7b038"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Landlords & Property Managers"
-    ]
-  },
-  {
-    "slug": "early-contractor-involvement-architects",
-    "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
-    "excerpt": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
-    "category": "Commercial",
-    "date": "2026-12-04",
-    "readMinutes": 6,
-    "image": {
-      "base": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "9351a864",
-        "f57f3a05",
-        "c946a7d6"
-      ],
-      "avif": [
-        "98d1c095",
-        "d403feab",
-        "a7bd3fa7"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Commercial"
-    ]
   }
 ];
 
 /** Every other published post, newest first, as a title link. */
 export const BLOG_TITLES = [
+  {
+    "slug": "cost-of-tenant-turnover-winnipeg",
+    "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg"
+  },
+  {
+    "slug": "commercial-renovation-process",
+    "title": "The Commercial Renovation Process: 9 Steps to Handover"
+  },
+  {
+    "slug": "rent-concessions-vs-renovations-winnipeg",
+    "title": "Rent Concessions or Renovations? What Fills Winnipeg Units"
+  },
+  {
+    "slug": "early-contractor-involvement-architects",
+    "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects"
+  },
   {
     "slug": "commercial-mortgage-renewal-renovations-winnipeg",
     "title": "Renovations Before a Commercial Mortgage Renewal or Sale"

@@ -9,6 +9,34 @@
 /** The newest published posts (blog-raw status "published"), newest first. */
 export const BLOG_NODE_POSTS = [
   {
+    "slug": "convert-house-to-duplex-winnipeg",
+    "title": "Convert a House to a Duplex in Winnipeg: Rules and Options",
+    "metaDescription": "Many Winnipeg lots can now hold up to four units. Compare duplex and triplex conversions and basement suites, and the permits each one needs.",
+    "date": "2026-12-31",
+    "ogImage": "/images/blog/convert-house-to-duplex-winnipeg/convert-a-house-to-a-duplex-1200x630.3a99df61.jpg"
+  },
+  {
+    "slug": "brick-repointing-cost-winnipeg-walk-ups",
+    "title": "Brick Repointing in Winnipeg Walk-Ups: Plan the Masonry Bill",
+    "metaDescription": "Many of Winnipeg's brick apartment buildings are decades old. Signs of masonry trouble, what drives repointing cost, and how to plan repairs.",
+    "date": "2026-12-31",
+    "ogImage": "/images/blog/brick-repointing-cost-winnipeg-walk-ups/brick-repointing-in-winnipeg-walk-1200x630.26c91eba.jpg"
+  },
+  {
+    "slug": "apartment-lobby-renovation-ideas",
+    "title": "Apartment Lobby Renovation Ideas Borrowed From Hotels",
+    "metaDescription": "Hotels know guests judge them by the lobby and hallway, and tenants do too. Apartment and office lobby renovation ideas from the hospitality playbook.",
+    "date": "2026-12-31",
+    "ogImage": "/images/blog/apartment-lobby-renovation-ideas/apartment-lobby-renovation-ideas-1200x630.4179059e.jpg"
+  },
+  {
+    "slug": "tenant-retention-upgrades-lease-renewal",
+    "title": "Tenant Retention Upgrades That Pay Off at Lease Renewal",
+    "metaDescription": "Every move-out costs vacant days and repairs. These tenant retention upgrades give Winnipeg residential and commercial tenants a reason to renew.",
+    "date": "2026-12-31",
+    "ogImage": "/images/blog/tenant-retention-upgrades-lease-renewal/tenant-retention-upgrades-that-pay-1200x630.58699e1f.jpg"
+  },
+  {
     "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
     "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
     "metaDescription": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
@@ -119,33 +147,5 @@ export const BLOG_NODE_POSTS = [
     "metaDescription": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
     "date": "2026-12-04",
     "ogImage": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x630.acf643c6.jpg"
-  },
-  {
-    "slug": "efficiency-manitoba-commercial-rebates",
-    "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
-    "metaDescription": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
-    "date": "2026-11-26",
-    "ogImage": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-1200x630.fee273a5.jpg"
-  },
-  {
-    "slug": "manitoba-rent-control-threshold-2000",
-    "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
-    "metaDescription": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
-    "date": "2026-11-26",
-    "ogImage": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-1200x630.2f97c584.jpg"
-  },
-  {
-    "slug": "winnipeg-construction-costs-2026",
-    "title": "Tariffs, Metals and Labour: What's Driving Winnipeg Construction Costs in 2026",
-    "metaDescription": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
-    "date": "2026-11-26",
-    "ogImage": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-1200x630.6a4f02f8.jpg"
-  },
-  {
-    "slug": "renovation-capital-vs-current-expense-canada",
-    "title": "Renovations: Capital vs Current Expense for Canadian Owners",
-    "metaDescription": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
-    "date": "2026-11-26",
-    "ogImage": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-1200x630.6b3e21b4.jpg"
   }
 ];
